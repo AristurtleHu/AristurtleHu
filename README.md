@@ -4,8 +4,8 @@
 - 🌱 Working Time: 10:00 - 23:00 (UTC +8:00)
 - 👯 I’m looking to collaborate on Edge Artificial Intelligence.
 - 📫 How to reach me:
-1. [email removed]
-2. [email removed]
+  - [email removed]
+  - [email removed]
 
 <!--
 #### My GitHub Stats
