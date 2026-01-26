@@ -6,13 +6,11 @@
   - [email removed]
   - [email removed]
 
-<!--
 #### My GitHub Stats
 ![AristurtleHu's GitHub stats](https://github-readme-stats.vercel.app/api?username=AristurtleHu&show_icons=true&theme=radical)
 
 #### Top Languages
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AristurtleHu&layout=compact&theme=radical)
--->
 
 #### Connect with me
 - [Personal Website](https://aristurtlehu.github.io)
