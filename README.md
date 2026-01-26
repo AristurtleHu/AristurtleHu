@@ -4,6 +4,7 @@
 - 📫 How to reach me:
   - [email removed]
   - [email removed]
+  - [email removed]
 
 <!--
 #### My GitHub Stats
