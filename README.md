@@ -4,7 +4,6 @@ Computer Science undergraduate at **ShanghaiTech University** (exchange at **Gre
 
 ## GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AristurtleHu&amp;show_icons=true&amp;theme=radical" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AristurtleHu&amp;layout=compact&amp;theme=radical" height="165" alt="Top languages" />
-</p>
+![AristurtleHu's GitHub stats](https://github-readme-stats.vercel.app/api?username=AristurtleHu&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AristurtleHu&layout=compact&theme=radical)
