@@ -1,32 +1,11 @@
-### Hi, I'm Renyi Yang, currently an undergraduate student major in CS.
+# Hi, I'm Renyi Yang 👋
 
-#### About Me
-- 📫 How to reach me:
-  - [email removed]
-  - [email removed]
-  - [email removed]
+Computer Science undergraduate at **ShanghaiTech University** (exchange at **Grenoble INP**). I build **AI systems** and work on **forward deployment**.
 
-#### My GitHub Stats
+## GitHub Stats
+
 ![AristurtleHu's GitHub stats](https://github-readme-stats.vercel.app/api?username=AristurtleHu&show_icons=true&theme=radical)
 
-#### Top Languages
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AristurtleHu&layout=compact&theme=radical)
 
-#### Connect with me
-- [Personal Website](https://aristurtlehu.github.io)
-
-### Alakazam! :>
-<!--
-**AristurtleHu/AristurtleHu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![GitHub Streak](https://streak-stats.demolab.com?user=AristurtleHu&theme=radical)
