@@ -12,8 +12,8 @@ Computer Science undergraduate at **ShanghaiTech University** (exchange at **Gre
 <summary>☕ Buy me a coffee</summary>
 
 <p align="center">
-  <img src="docs/alipay.jpg" width="200" alt="Alipay" />
-  <img src="docs/wechat.png" width="200" alt="WeChat Pay" />
+  <img src="docs/alipay.jpg" height="280" alt="Alipay" />
+  <img src="docs/wechat.png" height="280" alt="WeChat Pay" />
 </p>
 
 <p align="center"><sub>Alipay · WeChat Pay</sub></p>
