@@ -1,6 +1,13 @@
 # Hi, I'm Renyi Yang 👋
 
+<details>
+<summary>How to reach me</summary>
+
+<br>
+
 📫 yangry2023 [at] shanghaitech.edu.cn
+
+</details>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AristurtleHu&amp;show_icons=true&amp;theme=radical&amp;hide_border=true" height="165" alt="GitHub stats" />
