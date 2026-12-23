@@ -1,6 +1,6 @@
 # Hi, I'm Renyi Yang 👋
 
-📫 [email removed]
+📫 yangry2023 [at] shanghaitech.edu.cn
 
 <details>
 <summary>📊 GitHub Stats</summary>
