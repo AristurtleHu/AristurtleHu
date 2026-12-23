@@ -14,7 +14,7 @@
 
 <br>
 
-📫 yangry2023 [at] shanghaitech.edu.cn
+yangry2023 [at] shanghaitech.edu.cn
 
 </details>
 
