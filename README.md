@@ -7,6 +7,7 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=AristurtleHu&amp;theme=radical&amp;hide_border=true" height="165" alt="GitHub streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AristurtleHu&amp;theme=radical&amp;utcOffset=8" height="165" alt="Productive time" />
 </p>
 
 <details>
