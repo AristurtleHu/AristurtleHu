@@ -2,11 +2,6 @@
 
 📫 yangry2023 [at] shanghaitech.edu.cn
 
-<details>
-<summary>📊 GitHub Stats</summary>
-
-<br>
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AristurtleHu&amp;show_icons=true&amp;theme=radical&amp;hide_border=true" height="165" alt="GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AristurtleHu&amp;layout=compact&amp;theme=radical&amp;hide_border=true" height="165" alt="Top languages" />
@@ -15,8 +10,6 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=AristurtleHu&amp;theme=radical&amp;hide_border=true" height="165" alt="GitHub streak" />
 </p>
-
-</details>
 
 ---
 
