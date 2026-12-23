@@ -10,7 +10,7 @@
 </p>
 
 <details>
-<summary>How to reach me</summary>
+<summary>📫 How to reach me</summary>
 
 <br>
 
